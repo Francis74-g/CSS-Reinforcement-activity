@@ -1,0 +1,57 @@
+h1 {
+  text-align: left;
+  font-family: "times new roman", serif;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.basic {
+  border: 2px solid black;
+  border-radius: 15px;
+  font-family: "Arial", sans-serif;
+  text-align: left;
+  width: 80%;
+  margin-left: 0px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  background-color: rgb(235, 241, 243);
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(106, 134, 232);
+}
+}
+.Standard
+{ border: 2px solid black;
+  border-radius: 15px;
+  font-family: "Arial", sans-serif;
+  text-align: left;
+  width: 80%;
+  margin-left: 0px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  background-color: rgb(223, 230, 227);
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(106, 134, 232);
+}}
+
+.Premium
+{ border: 2px solid black;
+  border-radius: 15px;
+  font-family: "Arial", sans-serif;
+  text-align: left;
+  width: 80%;
+  margin-left: 0px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  background-color: rgb(249, 241, 245);
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(106, 134, 232);
+}}

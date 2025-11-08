@@ -1,0 +1,176 @@
+.first-article {
+  border: 5px solid greenyellow;
+  background-color: blue;
+  color: white;
+  font-family: "courier", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border-radius: 20px;
+}
+
+.first-h2 {
+  color: yellow;
+  font-style: italic;
+  
+}
+
+.second-h2 {
+  color: red;
+  text-transform: uppercase;
+}
+
+.third-article {
+  background-color: lightblue;
+  border: 5px dashed black;
+  font-size: 18px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.fancy-button {
+  border: 5px solid black;
+  font-size: 20px;
+  background-color: orange;
+  &:hover {
+    background-color: green;
+  }
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-radius: 20px;
+ 
+}
+body {
+  background-color: white;
+}
+.btn-primary
+{
+  background-color: lightblue; 
+  &:hover {
+    background-color: rgb(70, 176, 49);
+    color: white;
+  }
+  border: 5px solid darkblue;
+  border-radius: 15px;
+  font-family: "Arial Black", Gadget, sans-serif;
+  padding:15px;
+  margin-right: 100px;
+}
+
+
+.btn-secondary
+{
+  background-color: lightgray; 
+  &:hover {
+    background-color: rgb(176, 49, 49);
+    color: white;
+  }
+  border: 5px solid gray;
+  border-radius: 15px;
+  font-family: "Arial Black", Gadget, sans-serif;
+  padding:15px;
+}
+
+.alert-success  
+{
+    background-color: rgb(194, 243, 203);
+  border: 1px solid rgb(18, 27, 22);
+  border-radius: 1px;
+  padding: 1px;
+  font-family: "Times New Roman", Gadget, sans-serif;
+  margin-bottom: 10px;
+}
+.alert-warning
+{
+  background-color: rgb(234, 192, 114);
+  border: 1px solid black;
+  border-radius: 1px;
+  padding: 1px;
+  font-family: "Times New Roman", Gadget, sans-serif;
+  margin-bottom: 10px;
+}
+
+.badge-new
+{
+  background-color: lightblue;
+  color: rgb(37, 64, 82);
+  border: 1px solid black;
+  border-radius: 30px;
+  padding: 8px;
+  border-width: 2px;
+  font-family: "Verdana", Gadget, sans-serif;
+  margin-top: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-left: 15px;
+
+}
+
+.badge-Info
+{
+  background-color: rgb(227, 220, 244);
+  color: rgb(18, 13, 32);
+  border: 1px solid black;
+  border-radius: 30px;
+  padding: 8px;
+  border-width: 2px;
+  font-family: "Verdana", Gadget, sans-serif;
+  margin-top: 10px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-left: 10px; 
+}
+
+.badge-sale
+{
+  background-color: rgb(232, 186, 200);
+  color: rgb(116, 28, 28);
+  border: 1px solid black;
+  border-radius: 30px;
+  padding: 8px;
+  border-width: 2px;
+  font-family: "Verdana", Gadget, sans-serif;
+  margin-top: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+.card
+{
+  border: 3px solid black;
+  border-radius: 15px;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color:   white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  .btn-primary
+  {
+    margin-top: 10px;
+    margin-left: 15px;
+    padding: 1px 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 0px;
+    background-color: lightgray;
+        } 
+  }
+.header-bar
+{
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  font-family: "Times New Roman", Gadget, sans-serif;
+  font-size: 10px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+
+  .sign-in 
+  {
+  background-color: grey; 
+  font-family: "Times New Roman", Gadget, sans-serif;
+  padding:0px;
+  border-radius: 0px;
+  width: fit-content;
+      }
+}
+
+
+
